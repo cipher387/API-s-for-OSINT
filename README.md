@@ -141,8 +141,12 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | Linkedin company search API | https://docs.microsoft.com/en-us/linkedin/marketing/integrations/community-management/organizations/company-search?context=linkedin%2Fcompliance%2Fcontext&tabs=http | Find companies using keywords, industry, location, and other criteria | FREE                                  |
  | Mattermark                  | https://rapidapi.com/raygorodskij/api/Mattermark/                                                                                                                    | Get companies and investor information                                | free 14-day trial, from $49 per month |
  | W System EU Business Data | https://wsystem.dev/eu-company-registry-api | EU company lookup in official national registers (FR SIRENE, NO, FI, CZ, PL KRS, EE) with GLEIF LEI fallback, plus EU VAT (VIES), EORI and sanctions screening (EU, UN, OFAC SDN, UK). REST and remote MCP server | 20 requests/day FREE without key, then $0.01 per lookup (x402) or from EUR 19/month |
+ | Kausate | https://docs.kausate.com | Real-time company data from official registers worldwide (search, reports, shareholders/UBO, financials, original filings with timestamp and hash, webhooks) | Paid, self-serve signup; sandbox available |
  | Datacircle                  | https://api.datacircle.dev/v1                                                                                                                                        | Find the best GTM APIs at https://datacircle.dev. Search every API and plan, with scores from real calls | FREE, no key                          |
-| Company Social Profile Finder | https://apify.com/publicrecords/company-social-profile-finder | Company domain, name or Google Maps place ID to its LinkedIn, X, YouTube, Instagram and Facebook links, each with a confidence score and evidence. Companies only, no people lookups. REST API and remote MCP server | Paid, pricing on the Apify page |
+ | Company Social Profile Finder | https://apify.com/publicrecords/company-social-profile-finder | Company domain, name or Google Maps place ID to its LinkedIn, X, YouTube, Instagram and Facebook links, each with a confidence score and evidence. Companies only, no people lookups. REST API and remote MCP server | Paid, pricing on the Apify page |
+ | Google Ads Transparency Scraper | https://apify.com/publicrecords/google-ads-transparency-scraper | Google ads a company runs, from the public Ads Transparency Center: new, running or stopped ads with first/last shown dates, by domain or advertiser ID. REST API and remote MCP server | Paid, pricing on the Apify page |
+ | USAspending Awards Scraper | https://apify.com/publicrecords/usaspending-awards-scraper | US federal contract and grant awards from USAspending.gov by recipient, agency, NAICS and period. REST API and remote MCP server | Paid, pricing on the Apify page |
+
 
 
 
@@ -261,6 +265,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Kiprio Email Validate | https://kiprio.com/v1/email-validate/ | Validate email addresses with MX record checks, disposable domain detection, and typo suggestions                                                                                | FREE                                               |
 | OSINT Industries      | https://www.osint.industries/         | A powerful OSINT (Open-Source Intelligence) platform designed for investigators, analysts, and organizations to uncover digital footprints and gather real-time intelligence. It enables users to search emails, phone numbers, and other selectors to reveal online presence, perform background checks, and conduct digital investigations with unmatched accuracy and immediate insights                                                                                                                                                           | Free for non-profits; pricing for others varies                                               |
 | looot | https://looot.ai | Pay-per-call API and MCP server for work email and phone lookup, email verification, and company and people enrichment | PAID. Prepaid balance from $5, failed calls cost $0, no free tier |
+| Leadsets | https://www.leadsets.ai/docs | Unlimited B2B Contact Data for AI Agents, Starting from $29/mo. Search people and companies, enrich contacts and verify work emails (verified, catch-all, unknown or invalid) over REST or MCP | 1,000 enrichments and 100 search records FREE, from $29 in month |
 
 
 
@@ -290,6 +295,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Hudson Rock | https://cavalier.hudsonrock.com/docs | Search if a domain, email address, or username was compromised in global Infostealer malware campaigns | FREE |
 | Lunar Domain Exposure API | https://docs.webz.io/docs/webz/domain-exposure-api | Aggregated domain exposure from infostealer logs and data breaches over the previous 12 months, including exposure counts, timelines, malware families and affected services | FREE; no API key required |
 | Have I Been Ransomed? | https://haveibeenransom.com/howapi | Check if your email, phone or company has been leaked by ransomware gangs, stealers or traditional breaches | Paid |
+| CheckLeaked | https://checkleaked.cc/developers | search email, username, phone, domain, password or hash in breach databases; keyless k-anonymity password range and email breach-preview endpoints | Free tier, paid plans |
 
 
 
@@ -424,7 +430,10 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Social Fetch | https://www.socialfetch.dev/docs | Public profiles, posts, comments, transcripts and search from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and more, as JSON, plus an MCP server | 100 free credits, paid from $14
 | Adspy | https://www.adspy.sh | Hosted MCP server for Claude, Claude Code and Codex to research brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts. REST API on Enterprise only | Free plan, paid from $19 / month |
 | DataXAPI | https://dataxapi.com/docs/ | Public posts, comments, accounts, search results and hot lists from Douyin, Xiaohongshu (RedNote), WeChat Official Accounts and Channels, Weibo, Bilibili, Zhihu, Kuaishou, TikTok, X, YouTube, Instagram and Reddit, plus Meta and Google ad libraries, as JSON; REST and a hosted MCP server. Failed calls are free | Pay per call from $0.0003, up to 333 calls FREE |
- 
+| Handles API | https://handlesapi.com/docs | Public profile, post and audience data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn as JSON. OpenAPI 3.1 spec, MCP server and SDKs | 100 free trial credits, paid from $29 / month |
+| Groundsocial | https://groundsocial.dev/docs | Public posts, comments, profiles, transcripts and search from Reddit, X, TikTok, Instagram, YouTube, LinkedIn and 70+ more platforms as JSON, over REST or a hosted MCP server | 100 free credits, then from $10 per 10,000 credits |
+
+  
 ## UNOFFICIAL APIs
 > !WARNING Use with caution! Accounts may be blocked permanently for using unofficial APIs.
  
