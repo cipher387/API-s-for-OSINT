@@ -141,6 +141,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | Linkedin company search API | https://docs.microsoft.com/en-us/linkedin/marketing/integrations/community-management/organizations/company-search?context=linkedin%2Fcompliance%2Fcontext&tabs=http | Find companies using keywords, industry, location, and other criteria | FREE                                  |
  | Mattermark                  | https://rapidapi.com/raygorodskij/api/Mattermark/                                                                                                                    | Get companies and investor information                                | free 14-day trial, from $49 per month |
  | W System EU Business Data | https://wsystem.dev/eu-company-registry-api | EU company lookup in official national registers (FR SIRENE, NO, FI, CZ, PL KRS, EE) with GLEIF LEI fallback, plus EU VAT (VIES), EORI and sanctions screening (EU, UN, OFAC SDN, UK). REST and remote MCP server | 20 requests/day FREE without key, then $0.01 per lookup (x402) or from EUR 19/month |
+ | Kausate | https://docs.kausate.com | Real-time company data from official registers worldwide (search, reports, shareholders/UBO, financials, original filings with timestamp and hash, webhooks) | Paid, self-serve signup; sandbox available |
  | Datacircle                  | https://api.datacircle.dev/v1                                                                                                                                        | Find the best GTM APIs at https://datacircle.dev. Search every API and plan, with scores from real calls | FREE, no key                          |
 
 
@@ -289,6 +290,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Hudson Rock | https://cavalier.hudsonrock.com/docs | Search if a domain, email address, or username was compromised in global Infostealer malware campaigns | FREE |
 | Lunar Domain Exposure API | https://docs.webz.io/docs/webz/domain-exposure-api | Aggregated domain exposure from infostealer logs and data breaches over the previous 12 months, including exposure counts, timelines, malware families and affected services | FREE; no API key required |
 | Have I Been Ransomed? | https://haveibeenransom.com/howapi | Check if your email, phone or company has been leaked by ransomware gangs, stealers or traditional breaches | Paid |
+| CheckLeaked | https://checkleaked.cc/developers | search email, username, phone, domain, password or hash in breach databases; keyless k-anonymity password range and email breach-preview endpoints | Free tier, paid plans |
 
 
 
@@ -424,7 +426,9 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Adspy | https://www.adspy.sh | Hosted MCP server for Claude, Claude Code and Codex to research brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts. REST API on Enterprise only | Free plan, paid from $19 / month |
 | DataXAPI | https://dataxapi.com/docs/ | Public posts, comments, accounts, search results and hot lists from Douyin, Xiaohongshu (RedNote), WeChat Official Accounts and Channels, Weibo, Bilibili, Zhihu, Kuaishou, TikTok, X, YouTube, Instagram and Reddit, plus Meta and Google ad libraries, as JSON; REST and a hosted MCP server. Failed calls are free | Pay per call from $0.0003, up to 333 calls FREE |
 | Handles API | https://handlesapi.com/docs | Public profile, post and audience data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn as JSON. OpenAPI 3.1 spec, MCP server and SDKs | 100 free trial credits, paid from $29 / month |
- 
+| Groundsocial | https://groundsocial.dev/docs | Public posts, comments, profiles, transcripts and search from Reddit, X, TikTok, Instagram, YouTube, LinkedIn and 70+ more platforms as JSON, over REST or a hosted MCP server | 100 free credits, then from $10 per 10,000 credits |
+
+  
 ## UNOFFICIAL APIs
 > !WARNING Use with caution! Accounts may be blocked permanently for using unofficial APIs.
  
