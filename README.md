@@ -146,6 +146,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | Company Social Profile Finder | https://apify.com/publicrecords/company-social-profile-finder | Company domain, name or Google Maps place ID to its LinkedIn, X, YouTube, Instagram and Facebook links, each with a confidence score and evidence. Companies only, no people lookups. REST API and remote MCP server | Paid, pricing on the Apify page |
  | Google Ads Transparency Scraper | https://apify.com/publicrecords/google-ads-transparency-scraper | Google ads a company runs, from the public Ads Transparency Center: new, running or stopped ads with first/last shown dates, by domain or advertiser ID. REST API and remote MCP server | Paid, pricing on the Apify page |
  | USAspending Awards Scraper | https://apify.com/publicrecords/usaspending-awards-scraper | US federal contract and grant awards from USAspending.gov by recipient, agency, NAICS and period. REST API and remote MCP server | Paid, pricing on the Apify page |
+ | RestoSignals | https://restosignals.com/docs | US liquor-license lookup from state records (TX, CA, NY, VA, FL, OR, CO and Chicago) by business name, owner name, address or license number: type, status and expiry. Also new US restaurant/bar businesses fused from liquor, permit and business filings. REST API and remote MCP server | Partly FREE: keyless license search (60/hour), 100 free credits, then paid |
 
 
 
