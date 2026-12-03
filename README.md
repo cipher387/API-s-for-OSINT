@@ -147,7 +147,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | Google Ads Transparency Scraper | https://apify.com/publicrecords/google-ads-transparency-scraper | Google ads a company runs, from the public Ads Transparency Center: new, running or stopped ads with first/last shown dates, by domain or advertiser ID. REST API and remote MCP server | Paid, pricing on the Apify page |
  | USAspending Awards Scraper | https://apify.com/publicrecords/usaspending-awards-scraper | US federal contract and grant awards from USAspending.gov by recipient, agency, NAICS and period. REST API and remote MCP server | Paid, pricing on the Apify page |
  | RestoSignals | https://restosignals.com/docs | US liquor-license lookup from state records (TX, CA, NY, VA, FL, OR, CO and Chicago) by business name, owner name, address or license number: type, status and expiry. Also new US restaurant/bar businesses fused from liquor, permit and business filings. REST API and remote MCP server | Partly FREE: keyless license search (60/hour), 100 free credits, then paid |
-
+ | Edgrapi | https://edgrapi.com/docs | US government and SEC data as JSON on one key: SAM.gov contract opportunities and awards, USAspending awards, Grants.gov grants, House STOCK Act trades, LDA lobbying filings and SEC EDGAR (insider trades, 13F, 8-K, XBRL). REST and remote MCP server | 50 credits FREE (no card), then from $3/month |
 
 
 
@@ -436,6 +436,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Skool Community Scraper | https://apify.com/publicrecords/skool-community-growth-tracker | Search Skool communities by keyword: members, price, rating, estimated revenue and daily growth. REST API and remote MCP server | Paid, pricing on the Apify page |
 | Handles API | https://handlesapi.com/docs | Public profile, post and audience data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn as JSON. OpenAPI 3.1 spec, MCP server and SDKs | 100 free trial credits, paid from $29 / month |
 | Groundsocial | https://groundsocial.dev/docs | Public posts, comments, profiles, transcripts and search from Reddit, X, TikTok, Instagram, YouTube, LinkedIn and 70+ more platforms as JSON, over REST or a hosted MCP server | 100 free credits, then from $10 per 10,000 credits |
+| Tapline | https://tapline.sh/docs | Public profiles, posts, comments, transcripts and search from Instagram, TikTok, YouTube, X, LinkedIn, Facebook, Pinterest and Google Maps, plus Brave web search, as JSON over REST and an MCP server | 100 free credits, paid from $49 / month |
 
   
 ## UNOFFICIAL APIs
@@ -483,6 +484,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
   | ScraperAPI | https://www.scraperapi.com/   |  Google Search API       | from $49/mo   |
   | Google & YouTube APIs — FlashData | https://flashdata.dev | Google web, news, image, shopping, video and places search; YouTube search, video/channel data, transcripts, captions, and video/audio downloads. | From $0.40/1,000 Google requests; $0.20/1,000 standard YouTube requests; $0.04/GB downloads (Business: $1,999/month). |
   | [SearchApi](https://www.searchapi.io/) | SearchApi - real-time JSON API to access 50+ SERP engines like Google, Bing, Baidu, YouTube, Amazon, and more. | 100 requests FREE |
+  | Keenable | https://keenable.ai | Web search API for AI agents on its own index: ranked results with snippets and dates, plus page fetch as clean markdown | 100,000 requests/month FREE with an API key, then $4/1,000 |
 
   
   
