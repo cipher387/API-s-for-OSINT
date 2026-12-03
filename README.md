@@ -492,6 +492,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  
   | Name       | Link                    | Description                          | Price                   |
   | ---------- | ----------------------- | ------------------------------------ | ----------------------- |
+  | AssetFeed AI Detector | https://assetfeed.com/ai-content-detector/api | Estimates the AI-written share of English text, with per-segment scores | Freemium/100 credits per month free |
   | MediaStack | https://mediastack.com/ | News articles search results in JSON | 500 requests/month FREE |
   
 ## Darknet
