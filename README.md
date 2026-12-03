@@ -435,6 +435,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Skool Community Scraper | https://apify.com/publicrecords/skool-community-growth-tracker | Search Skool communities by keyword: members, price, rating, estimated revenue and daily growth. REST API and remote MCP server | Paid, pricing on the Apify page |
 | Handles API | https://handlesapi.com/docs | Public profile, post and audience data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn as JSON. OpenAPI 3.1 spec, MCP server and SDKs | 100 free trial credits, paid from $29 / month |
 | Groundsocial | https://groundsocial.dev/docs | Public posts, comments, profiles, transcripts and search from Reddit, X, TikTok, Instagram, YouTube, LinkedIn and 70+ more platforms as JSON, over REST or a hosted MCP server | 100 free credits, then from $10 per 10,000 credits |
+| Tapline | https://tapline.sh/docs | Public profiles, posts, comments, transcripts and search from Instagram, TikTok, YouTube, X, LinkedIn, Facebook, Pinterest and Google Maps, plus Brave web search, as JSON over REST and an MCP server | 100 free credits, paid from $49 / month |
 
   
 ## UNOFFICIAL APIs
