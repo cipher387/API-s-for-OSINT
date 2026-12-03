@@ -380,6 +380,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
   | Bing Images Search API | https://www.microsoft.com/en-us/bing/apis/bing-image-search-api | With Bing Image Search API v7, help users scour the web for images. Results include thumbnails, full image URLs, publishing website info, image metadata, and more. | 1,000 requests free per month FREE |
   | MRISA | https://github.com/vivithemage/mrisa | MRISA (Meta Reverse Image Search API) is a RESTful API which takes an image URL, does a reverse Google image search, and returns a JSON array with the search results | FREE? (no official) |
   | PicImageSearch | https://github.com/kitUIN/PicImageSearch | Aggregator for different Reverse Image Search API | FREE? (no official) |
+  | Google Lens API | https://alphaosint.com/sources/google-lens-api/ | Unofficial API: Google Lens reverse image search for visually similar images and every page carrying the exact same image, from an image URL, upload or base64, as JSON | Paid |
 
 
 
