@@ -148,6 +148,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | USAspending Awards Scraper | https://apify.com/publicrecords/usaspending-awards-scraper | US federal contract and grant awards from USAspending.gov by recipient, agency, NAICS and period. REST API and remote MCP server | Paid, pricing on the Apify page |
  | RestoSignals | https://restosignals.com/docs | US liquor-license lookup from state records (TX, CA, NY, VA, FL, OR, CO and Chicago) by business name, owner name, address or license number: type, status and expiry. Also new US restaurant/bar businesses fused from liquor, permit and business filings. REST API and remote MCP server | Partly FREE: keyless license search (60/hour), 100 free credits, then paid |
  | Edgrapi | https://edgrapi.com/docs | US government and SEC data as JSON on one key: SAM.gov contract opportunities and awards, USAspending awards, Grants.gov grants, House STOCK Act trades, LDA lobbying filings and SEC EDGAR (insider trades, 13F, 8-K, XBRL). REST and remote MCP server | 50 credits FREE (no card), then from $3/month |
+ | Shopify Stores API | https://apiwren.com/shopify-stores-api | Look up a Shopify store by domain, or search about 3.5 million Shopify stores by country, industry, niche, installed app or theme. Store emails, phone numbers and social links on the Ultra and Mega plans. REST API on RapidAPI | 20 requests/month FREE (RapidAPI asks for a card), then from $14.99/month |
 
 
 
