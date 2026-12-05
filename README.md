@@ -75,9 +75,9 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | Name      | Link                                  | Description                                              | Price          |
  | --------- | ------------------------------------- | -------------------------------------------------------- | -------------- |
  | Shodan    | https://developer.shodan.io           |  Search engine for Internet connected host and devices | from $59/month |
- | Netlas.io |   https://docs.netlas.io/automation/            |  Search engine for Internet connected host and devices. Read more at [Netlas CookBook](https://github.com/netlas-io/netlas-cookbook)   |   Partly FREE       |
+ | Netlas.io |   https://docs.netlas.io/api-reference/            |  Search engine for Internet connected host and devices. Read more at [Netlas CookBook](https://github.com/netlas-io/netlas-cookbook)   |   Partly FREE       |
  | Fofa.info   | https://en.fofa.info/api |  Search engine for Internet connected host and devices | from $25/month            |
- | Censys.io | https://censys.io/api                 | Search engine for Internet connected host and devices    | Partly FREE           |
+ | Censys.io | https://docs.censys.com/reference/get-started                 | Search engine for Internet connected host and devices    | Partly FREE           |
  | Hunter.how | https://hunter.how/search-api              |   Search engine for Internet connected host and devices  |  Partly FREE       |
  | Fullhunt.io |  https://api-docs.fullhunt.io/#introduction             | Search engine for Internet connected host and devices   |    Partly FREE     |
  | IPQuery.io | https://ipquery.io | API for ip information such as ip risk, geolocation data, and asn details | FREE |
@@ -248,8 +248,10 @@ If you’re looking for the most versatile solution for investigations, try OneQ
   | Name               | Link                                                                                 | Description                                                        | Price                            |
   | ------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------ | -------------------------------- |
   | Binlist.net        | https://binlist.net/                                                                 | get information about bank by BIN                                  | FREE                             |
-  | FDIC Bank Data API | https://banks.data.fdic.gov/docs/                                                    | institutions, locations and history events                         | FREE                             |
+  | FDIC Bank Data API | https://api.fdic.gov/banks/docs                                                    | institutions, locations and history events                         | FREE                             |
   | Amdoren            | https://www.amdoren.com/currency-api/                                                | Free currency API with over 150 currencies                         | FREE                             |
+  | VATComply.com      | https://www.vatcomply.com/                                              | Exchange rates, geolocation and VAT number validation              | FREE                             |
+  | Alpaca             | https://docs.alpaca.markets/docs/about-market-data-api | Realtime and historical market data on all US equities and ETFs    | FREE                             |
   | VATComply.com      | https://www.vatcomply.com/documentation                                              | Exchange rates, geolocation and VAT number validation              | FREE                             |
   | CurrencyFreaks | https://currencyfreaks.com/ | Exchange rates for 166 fiat currencies, 876 cryptocurrencies and 4 precious metals, with history back to 1984. Conversion, time series, fluctuation and IP-to-currency endpoints | 1,000 requests/month FREE (daily USD rates) / Paid |
   | Alpaca             | https://alpaca.markets/docs/api-documentation/api-v2/market-data/alpaca-data-api-v2/ | Realtime and historical market data on all US equities and ETFs    | FREE                             |
@@ -343,7 +345,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | BlockFacts         | https://blockfacts.io/                    | Real-time crypto data from multiple exchanges via a single unified API, and much more | FREE                      |
 | Brave NewCoin      | https://bravenewcoin.com/developers       | Real-time and historic crypto data from more than 200+ exchanges                      | FREE                      |
 | WorldCoinIndex     | https://www.worldcoinindex.com/apiservice | Cryptocurrencies Prices                                                               | FREE                      |
-| WalletLabels     | https://www.walletlabels.xyz/docs | Labels for 7,5 million Ethereum wallets                                                             | FREE                      |
+| WalletLabels     | https://walletlabels.xyz/#api | Labels for 7,5 million Ethereum wallets                                                             | FREE                      |
 
 
 
@@ -412,12 +414,12 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | Name                           | Link                                                   | Description                                                                                       | Price |
  | ------------------------------ | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------- | ----- |
  | HiCreators                        | https://hicreator.ai/api-docs               |       API for collecting info about X(Twitter), YouTube, Instagram and TikTok influencers.                | from $59 / month |                                                                                     |       |
- | Twitch                         | https://dev.twitch.tv/docs/v5/reference                |                                                                                                   |       |
+ | Twitch                         | https://dev.twitch.tv/docs/api/reference/                |                                                                                                   |       |
  | YouTube Data API               | https://developers.google.com/youtube/v3               |                                                                                                   |       |
  | Arcmira | https://arcmira.com/docs | YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. | Free tier and paid plans |
  | Reddit                         | https://www.reddit.com/dev/api/                        |                                                                                                   |       |
  | Vkontakte                      | https://vk.com/dev/methods                             |                                                                                                   |       |
- | Twitter API                    | https://developer.twitter.com/en                       |                                                                                                   |       |
+ | Twitter API                    | https://docs.x.com/                       |                                                                                                   |       |
  | Linkedin API                   | https://docs.microsoft.com/en-us/linkedin/             |                                                                                                   |       |
  | All Facebook and Instagram API | https://developers.facebook.com/docs/                  |                                                                                                   |       |
  | Whatsapp Business API          | https://www.whatsapp.com/business/api                  |                                                                                                   |       |
@@ -538,7 +540,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | Name          | Link                         | Description                       | Price |
  | ------------- | ---------------------------- | --------------------------------- | ----- |
  | National Vulnerability Database CVE Search API |  https://nvd.nist.gov/developers/vulnerabilities  | Get basic information about CVE and CVE history  | FREE |
- | OpenCVE API  | https://docs.opencve.io/api/cve/  | Get basic information about CVE  | FREE |
+ | OpenCVE API  | https://docs.opencve.io/api/  | Get basic information about CVE  | FREE |
  | CVEDetails API |  https://www.cvedetails.com/documentation/apis | Get basic information about CVE | partly FREE (?) |
  | CVESearch API | https://docs.cvesearch.com/  | Get basic information about CVE| by request |
  | KEVin API | https://kevin.gtfkd.com/ | API for accessing CISA's Known Exploited Vulnerabilities Catalog (KEV) and CVE Data | FREE |
