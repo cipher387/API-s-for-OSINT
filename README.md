@@ -441,6 +441,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Groundsocial | https://groundsocial.dev/docs | Public posts, comments, profiles, transcripts and search from Reddit, X, TikTok, Instagram, YouTube, LinkedIn and 70+ more platforms as JSON, over REST or a hosted MCP server | 100 free credits, then from $10 per 10,000 credits |
 | Tapline | https://tapline.sh/docs | Public profiles, posts, comments, transcripts and search from Instagram, TikTok, YouTube, X, LinkedIn, Facebook, Pinterest and Google Maps, plus Brave web search, as JSON over REST and an MCP server | 100 free credits, paid from $49 / month |
 | XTikAPI | https://xtikapi.com/docs | Unified REST API and hosted Streamable HTTP MCP server across 19 social media platforms (229 normalized endpoints): Douyin, Xiaohongshu (RedNote), WeChat Official Accounts and Channels, Kuaishou, Bilibili, Weibo, Zhihu, Xingtu, Pugongying, TikTok, YouTube, Instagram, X, Reddit, Threads, Telegram and LinkedIn. Failed calls are never charged | Free starter credits, pay per call ($0.002-$0.04) |
+| HuntAPI | https://docs.huntapi.com | Metadata of public video URLs from YouTube and other video platforms (title, duration, thumbnail, channel, view and like counts) as JSON, plus video download (mp4, webm, mkv) and audio extraction (mp3) | 10 free credits, no card required, paid from $99 / month |
 
   
 ## UNOFFICIAL APIs
