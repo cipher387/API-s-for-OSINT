@@ -138,6 +138,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | Name                        | Link                                                                                                                                                                 | Description                                                           | Price                                 |
  | --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------- |
  | Open corporates             | https://api.opencorporates.com                                                                                                                                       | Companies information                                                 | Paid, price upon request              |
+ | TrustComponent VAT Checker | https://docs.trustcomponent.com/api/tax-validation/ | Look up EU VAT numbers in bulk via REST API, up to 1,000 per request | Free up to 100 lookups/month, paid from €9/month |
  | Linkedin company search API | https://docs.microsoft.com/en-us/linkedin/marketing/integrations/community-management/organizations/company-search?context=linkedin%2Fcompliance%2Fcontext&tabs=http | Find companies using keywords, industry, location, and other criteria | FREE                                  |
  | Mattermark                  | https://rapidapi.com/raygorodskij/api/Mattermark/                                                                                                                    | Get companies and investor information                                | free 14-day trial, from $49 per month |
  | W System EU Business Data | https://wsystem.dev/eu-company-registry-api | EU company lookup in official national registers (FR SIRENE, NO, FI, CZ, PL KRS, EE) with GLEIF LEI fallback, plus EU VAT (VIES), EORI and sanctions screening (EU, UN, OFAC SDN, UK). REST and remote MCP server | 20 requests/day FREE without key, then $0.01 per lookup (x402) or from EUR 19/month |
@@ -146,7 +147,9 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | Company Social Profile Finder | https://apify.com/publicrecords/company-social-profile-finder | Company domain, name or Google Maps place ID to its LinkedIn, X, YouTube, Instagram and Facebook links, each with a confidence score and evidence. Companies only, no people lookups. REST API and remote MCP server | Paid, pricing on the Apify page |
  | Google Ads Transparency Scraper | https://apify.com/publicrecords/google-ads-transparency-scraper | Google ads a company runs, from the public Ads Transparency Center: new, running or stopped ads with first/last shown dates, by domain or advertiser ID. REST API and remote MCP server | Paid, pricing on the Apify page |
  | USAspending Awards Scraper | https://apify.com/publicrecords/usaspending-awards-scraper | US federal contract and grant awards from USAspending.gov by recipient, agency, NAICS and period. REST API and remote MCP server | Paid, pricing on the Apify page |
-
+ | RestoSignals | https://restosignals.com/docs | US liquor-license lookup from state records (TX, CA, NY, VA, FL, OR, CO and Chicago) by business name, owner name, address or license number: type, status and expiry. Also new US restaurant/bar businesses fused from liquor, permit and business filings. REST API and remote MCP server | Partly FREE: keyless license search (60/hour), 100 free credits, then paid |
+ | Edgrapi | https://edgrapi.com/docs | US government and SEC data as JSON on one key: SAM.gov contract opportunities and awards, USAspending awards, Grants.gov grants, House STOCK Act trades, LDA lobbying filings and SEC EDGAR (insider trades, 13F, 8-K, XBRL). REST and remote MCP server | 50 credits FREE (no card), then from $3/month |
+ | Shopify Stores API | https://apiwren.com/shopify-stores-api | Look up a Shopify store by domain, or search about 3.5 million Shopify stores by country, industry, niche, installed app or theme. Store emails, phone numbers and social links on the Ultra and Mega plans. REST API on RapidAPI | 20 requests/month FREE (RapidAPI asks for a card), then from $14.99/month |
 
 
 
@@ -169,8 +172,10 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | cl0q | https://cl0q.com | Open search engine for domain research & OSINT — 38.5M domains scanned, 24.8M pages indexed, free API tier (30 req/min, 1,000/day) | FREE |
 | NetAPI | https://netapi.com/help/api/ | Domain lists and datasets per TLD (DNS, IP, hostname, emails, WHOIS dates), daily newly registered and deleted domains, domain and reverse IP lookup, free compromised domains / IPs feeds and a free Top 1M websites list | FREE (feeds, Top 1M, JSON stats) / Paid plans for downloads and lookups |
 | Profundis | https://docs.profundis.io/api/api-usage/ | Search indexed DNS records and discover subdomains through an API. | PAID (subscription or credit pack) |
+| APIFreaks | https://apifreaks.com/ | One API key for 100+ APIs: WHOIS (live, historical, reverse), DNS, IP geolocation and reputation, SSL, email and phone validation, screenshots and web scraping. Also has an MCP server for AI agents | 10,000 credits FREE on signup / Paid |
 | VPNDetection | https://vpndetection.io/api | VPN, Tor and relay detection for any IP address, with its country and ASN. Paid plans add proxy and hosting flags and the evidence behind each | FREE (no key, no cap) / Paid |
 | BrandShield | https://brand-checker.appwrite.network | Query 78-TLD RDAP registration status, aftermarket parking nameservers, and preliminary USPTO trademark conflicts via JSON API | FREE (no key) |
+
 
 
 
@@ -204,7 +209,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 
 | Name         | Link                                    | Description                                                                                                                   | Price                      |
 | ------------ | --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
-| Whois freaks | https://whoisfreaks.com/                | well-parsed and structured domain WHOIS data for all domain names, registrars, countries and TLDs since the birth of internet | $19/5000 requests          |
+| Whois freaks | https://whoisfreaks.com/                | Live, historical and reverse WHOIS (by owner, company, email or keyword) for 7,800+ TLDs and 4.6B+ WHOIS records, plus DNS history, subdomains, SSL and IP reputation APIs | 500 credits FREE on signup / Paid |
 | WhoisXMLApi  | https://whois.whoisxmlapi.com           | gathers a variety of domain ownership and registration data points from a comprehensive WHOIS database                        | 500 requests in month/FREE |
 | IPtoWhois    | https://www.ip2whois.com/developers-api | Get detailed info about a domain                                                                                              | 500 requests/month FREE                       |
 | WhoisJsonApi | https://whoisjsonapi.com/               | Provides WHOIS data for all domain names, registrars, countries, and TLDs, covering the entire internet.                      | 2 millions/requests for $50|
@@ -214,12 +219,13 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Name             | Link                     | Description                                                                                                                                                                                                                   | Price                          |
 | ---------------- | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
 | Ipstack          | https://ipstack.com      | Detect country, region, city and zip code                                                                                                                                                                                     | FREE                           |
-| Ipgeolocation.io | https://ipgeolocation.io | provides country, city, state, province, local currency, latitude and longitude, company detail, ISP lookup, language, zip code, country calling code, time zone, current time, sunset and sunrise time, moonset and moonrise | 30 000 requests per month/FREE |
+| IPGeolocation.io | https://ipgeolocation.io | Look up IP geolocation, time zones and currency. Paid plans add IP security signals (VPN, proxy, Tor, bot, hosting and spam detection), company information, ASN and network data, and abuse contacts. [MCP setup](https://ipgeolocation.io/integrations/ipgeolocation-io-mcp) | Free Developer plan: 1,000 credits per day |
 | IPInfoDB         | https://ipinfodb.com/api | Free Geolocation tools and APIs for country, region, city and time zone lookup by IP address                                                                                                                                  | FREE                           |
 | IP API           | https://ip-api.com/      | Free domain/IP geolocation info                                                                                                                                                                                               | FREE                           |
 | Frostbyte API | https://agent-gateway-kappa.vercel.app | IP geolocation with country, city, region, ISP, coordinates, and timezone. Part of a unified API gateway with 40+ OSINT-friendly tools including DNS lookup, web scraping, and screenshots. | 200 credits FREE |
 | InternetData | https://internetdata.io | Geolocation, ASN, company and domain data for any IP address, AS or domain, by API or as databases you download. City-level location on paid plans | FREE (no key) / Paid |
 | Network Data Labs | https://www.networkdatalabs.com | IP geolocation with accuracy radius, ASN and known VPN/Tor flags | FREEMIUM |
+| IP2Location.io | https://www.ip2location.io | IP geolocation (country, region, city, coordinates, zip code, time zone and ASN), with open-proxy detection. Paid plans add ISP data and VPN, Tor and other proxy types | Free plan: 50,000 queries per month (1,000/day without a key) |
 
 
 ## Wi-fi lookup
@@ -246,10 +252,14 @@ If you’re looking for the most versatile solution for investigations, try OneQ
   | Amdoren            | https://www.amdoren.com/currency-api/                                                | Free currency API with over 150 currencies                         | FREE                             |
   | VATComply.com      | https://www.vatcomply.com/                                              | Exchange rates, geolocation and VAT number validation              | FREE                             |
   | Alpaca             | https://docs.alpaca.markets/docs/about-market-data-api | Realtime and historical market data on all US equities and ETFs    | FREE                             |
+  | VATComply.com      | https://www.vatcomply.com/documentation                                              | Exchange rates, geolocation and VAT number validation              | FREE                             |
+  | CurrencyFreaks | https://currencyfreaks.com/ | Exchange rates for 166 fiat currencies, 876 cryptocurrencies and 4 precious metals, with history back to 1984. Conversion, time series, fluctuation and IP-to-currency endpoints | 1,000 requests/month FREE (daily USD rates) / Paid |
+  | Alpaca             | https://alpaca.markets/docs/api-documentation/api-v2/market-data/alpaca-data-api-v2/ | Realtime and historical market data on all US equities and ETFs    | FREE                             |
   | Swiftcodesapi      | https://swiftcodesapi.com                                                            | Verifying the validity of a bank SWIFT code or IBAN account number | $39 per month/4000 swift lookups |
   | IBANAPI      | https://ibanapi.com                                                            | Validate IBAN number and get bank account information from it | Freemium/10$ Starter plan |
   | Eulerpool          | https://eulerpool.com/developers                                                     | Company profiles, executives, insider trades, ownership, market data | Freemium/100k requests per month free |
   | SiftingIO | https://sifting.io/docs | Real-time and historical US stock, forex, commodity and crypto data over REST and WebSocket | Freemium; API key required; 10,000 REST calls/month per market on Free |
+  | CommodityPriceAPI | https://commoditypriceapi.com/ | Latest, intraday and historical prices (back to 1990) for 520+ commodities (metals, energy, agriculture) in 150+ currencies | PAID (free trial, no card) |
 
 
 ## Email
@@ -265,8 +275,11 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Kiprio Disposable Email | https://kiprio.com/v1/disposable-email/ | Check if an email domain is disposable or temporary, no auth required                                                                                                             | FREE                                               |
 | Kiprio Email Validate | https://kiprio.com/v1/email-validate/ | Validate email addresses with MX record checks, disposable domain detection, and typo suggestions                                                                                | FREE                                               |
 | OSINT Industries      | https://www.osint.industries/         | A powerful OSINT (Open-Source Intelligence) platform designed for investigators, analysts, and organizations to uncover digital footprints and gather real-time intelligence. It enables users to search emails, phone numbers, and other selectors to reveal online presence, perform background checks, and conduct digital investigations with unmatched accuracy and immediate insights                                                                                                                                                           | Free for non-profits; pricing for others varies                                               |
+| MailVeri | https://mailveri.com/docs | Email verification REST API: SMTP mailbox check plus catch-all, disposable and role-account detection for single emails and bulk lists | 1,000 credits FREE on signup, then from $9 per 10,000 |
+| OSINT.SX | https://osint.sx/api | Checks an email, phone number, username or full name against 500+ sources and returns the sites it is registered on, with names, usernames and photos where shown | From $0.29 per search |
 | looot | https://looot.ai | Pay-per-call API and MCP server for work email and phone lookup, email verification, and company and people enrichment | PAID. Prepaid balance from $5, failed calls cost $0, no free tier |
 | Leadsets | https://www.leadsets.ai/docs | Unlimited B2B Contact Data for AI Agents, Starting from $29/mo. Search people and companies, enrich contacts and verify work emails (verified, catch-all, unknown or invalid) over REST or MCP | 1,000 enrichments and 100 search records FREE, from $29 in month |
+| ZeroBounce | https://www.zerobounce.net/docs/ | Email validation API with status, sub-status, disposable, role and catch-all flags, plus AI scoring, activity data and email finder | 100 validations/month FREE with business email sign-up, pay as you go from $39 for 2,000 |
 
 
 
@@ -378,6 +391,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
   | Bing Images Search API | https://www.microsoft.com/en-us/bing/apis/bing-image-search-api | With Bing Image Search API v7, help users scour the web for images. Results include thumbnails, full image URLs, publishing website info, image metadata, and more. | 1,000 requests free per month FREE |
   | MRISA | https://github.com/vivithemage/mrisa | MRISA (Meta Reverse Image Search API) is a RESTful API which takes an image URL, does a reverse Google image search, and returns a JSON array with the search results | FREE? (no official) |
   | PicImageSearch | https://github.com/kitUIN/PicImageSearch | Aggregator for different Reverse Image Search API | FREE? (no official) |
+  | Google Lens API | https://alphaosint.com/sources/google-lens-api/ | Unofficial API: Google Lens reverse image search for visually similar images and every page carrying the exact same image, from an image URL, upload or base64, as JSON | Paid |
 
 
 
@@ -435,6 +449,9 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Skool Community Scraper | https://apify.com/publicrecords/skool-community-growth-tracker | Search Skool communities by keyword: members, price, rating, estimated revenue and daily growth. REST API and remote MCP server | Paid, pricing on the Apify page |
 | Handles API | https://handlesapi.com/docs | Public profile, post and audience data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn as JSON. OpenAPI 3.1 spec, MCP server and SDKs | 100 free trial credits, paid from $29 / month |
 | Groundsocial | https://groundsocial.dev/docs | Public posts, comments, profiles, transcripts and search from Reddit, X, TikTok, Instagram, YouTube, LinkedIn and 70+ more platforms as JSON, over REST or a hosted MCP server | 100 free credits, then from $10 per 10,000 credits |
+| Tapline | https://tapline.sh/docs | Public profiles, posts, comments, transcripts and search from Instagram, TikTok, YouTube, X, LinkedIn, Facebook, Pinterest and Google Maps, plus Brave web search, as JSON over REST and an MCP server | 100 free credits, paid from $49 / month |
+| XTikAPI | https://xtikapi.com/docs | Unified REST API and hosted Streamable HTTP MCP server across 19 social media platforms (229 normalized endpoints): Douyin, Xiaohongshu (RedNote), WeChat Official Accounts and Channels, Kuaishou, Bilibili, Weibo, Zhihu, Xingtu, Pugongying, TikTok, YouTube, Instagram, X, Reddit, Threads, Telegram and LinkedIn. Failed calls are never charged | Free starter credits, pay per call ($0.002-$0.04) |
+| HuntAPI | https://docs.huntapi.com | Metadata of public video URLs from YouTube and other video platforms (title, duration, thumbnail, channel, view and like counts) as JSON, plus video download (mp4, webm, mkv) and audio extraction (mp3) | 10 free credits, no card required, paid from $99 / month |
 
   
 ## UNOFFICIAL APIs
@@ -482,6 +499,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
   | ScraperAPI | https://www.scraperapi.com/   |  Google Search API       | from $49/mo   |
   | Google & YouTube APIs — FlashData | https://flashdata.dev | Google web, news, image, shopping, video and places search; YouTube search, video/channel data, transcripts, captions, and video/audio downloads. | From $0.40/1,000 Google requests; $0.20/1,000 standard YouTube requests; $0.04/GB downloads (Business: $1,999/month). |
   | [SearchApi](https://www.searchapi.io/) | SearchApi - real-time JSON API to access 50+ SERP engines like Google, Bing, Baidu, YouTube, Amazon, and more. | 100 requests FREE |
+  | Keenable | https://keenable.ai | Web search API for AI agents on its own index: ranked results with snippets and dates, plus page fetch as clean markdown | 100,000 requests/month FREE with an API key, then $4/1,000 |
 
   
   
@@ -489,7 +507,12 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  
   | Name       | Link                    | Description                          | Price                   |
   | ---------- | ----------------------- | ------------------------------------ | ----------------------- |
+  | AssetFeed AI Detector | https://assetfeed.com/ai-content-detector/api | Estimates the AI-written share of English text, with per-segment scores | Freemium/100 credits per month free |
   | MediaStack | https://mediastack.com/ | News articles search results in JSON | 500 requests/month FREE |
+  | 链小知区块链 (Lianxiaozhi) | https://lianxiaozhi.com/agent | Chinese crypto news metadata and attributed summaries; rolling seven-day news/search window | FREE, no API key |
+
+
+
   
 ## Darknet
 
