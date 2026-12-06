@@ -242,6 +242,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | ----------- | ---------------------------------- | ---------------------------------------------------------------------- | ----- |
 | PeetingDB   | https://www.peeringdb.com/apidocs/ | Database of networks,  and the go-to location for interconnection data | FREE  |
 | PacketTotal | https://packettotal.com/api.html   | .pcap files analyze                                                    | FREE  |
+| Feodo Botnet Threat Intel MCP | https://www.mcpstamp.com/free-servers/feodo-botnet-threat-intel-mcp/ | Free MCP server for querying abuse.ch Feodo Tracker botnet C2 IP blocklists | FREE |
 
 ## Finance
 
