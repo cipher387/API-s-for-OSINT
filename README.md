@@ -362,6 +362,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
   | URLScan.io                            | https://urlscan.io/about-api/                                     | Scan and Analyse URLs    | FREE               |
   | Web of Thrust                         | https://support.mywot.com/hc/en-us/sections/360004477734-API-     | IP/domain/URL reputation | FREE               |
   | Threat Jammer                         | https://threatjammer.com/docs/introduction-threat-jammer-user-api | IP/domain/URL reputation | ???                |
+  | Scanify | https://scanify.to/developers | Checks a URL: follows redirects, reports domain age, look-alike brand names and the TLS certificate, and returns allow, review or block with the reasons | Freemium/50 checks a day without a key, 1,000 a month with a free key |
 
   
 ## Face Search
