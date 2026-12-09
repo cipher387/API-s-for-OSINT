@@ -176,6 +176,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | APIFreaks | https://apifreaks.com/ | One API key for 100+ APIs: WHOIS (live, historical, reverse), DNS, IP geolocation and reputation, SSL, email and phone validation, screenshots and web scraping. Also has an MCP server for AI agents | 10,000 credits FREE on signup / Paid |
 | VPNDetection | https://vpndetection.io/api | VPN, Tor and relay detection for any IP address, with its country and ASN. Paid plans add proxy and hosting flags and the evidence behind each | FREE (no key, no cap) / Paid |
 | BrandShield | https://brand-checker.appwrite.network | Query 78-TLD RDAP registration status, aftermarket parking nameservers, and preliminary USPTO trademark conflicts via JSON API | FREE (no key) |
+| BrowserSolver Website Technology API | https://docs.browsersolver.com/website-technology | Lists the CMS, frameworks, analytics, CDN and security tooling exposed by a public URL, as a plain list or with confidence scores and versions | 500 credits FREE at sign-up, no card required, paid from $49 / month (1 credit per lookup) |
 
 
 
