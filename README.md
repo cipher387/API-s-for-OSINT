@@ -557,6 +557,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
   | --------------- | --------------------------------------------- | ---------------------------------------------------------------------------------- | ----- |
   | Aviation Stack  | https://aviationstack.com                     | get information about flights, aircrafts and airlines                              | FREE  |
   | OpenSky Network | https://opensky-network.org/apidoc/index.html | Free real-time ADS-B aviation data                                                 | FREE  |
+  | SkyLink API | https://skylinkapi.com | ADS-B aircraft positions, flight status, METAR/TAF weather, NOTAMs and airport data | Paid (free trial on application) |
   | AviationAPI     | https://docs.aviationapi.com/                 | FAA Aeronautical Charts and Publications, Airport Information, and Airport Weather | FREE  |
   | FachaAPI | https://api.facha.dev | Aircraft details and live positioning API | FREE  |
   | Phantom Tide Restricted-Airspace Feed | https://github.com/tg12/phantomtide?tab=readme-ov-file#public-restricted-airspace-feed | Replay-derived restricted-airspace crossing feed for aircraft observed in public airspace data | FREE  |
