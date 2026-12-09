@@ -349,6 +349,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Brave NewCoin      | https://bravenewcoin.com/developers       | Real-time and historic crypto data from more than 200+ exchanges                      | FREE                      |
 | WorldCoinIndex     | https://www.worldcoinindex.com/apiservice | Cryptocurrencies Prices                                                               | FREE                      |
 | WalletLabels     | https://walletlabels.xyz/#api | Labels for 7,5 million Ethereum wallets                                                             | FREE                      |
+| XMRList            | https://xmrlist.com/api                   | Open data on businesses that accept Monero: category, country, KYC policy, Tor address | FREE                      |
 
 
 
