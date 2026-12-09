@@ -282,6 +282,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | looot | https://looot.ai | Pay-per-call API and MCP server for work email and phone lookup, email verification, and company and people enrichment | PAID. Prepaid balance from $5, failed calls cost $0, no free tier |
 | Leadsets | https://www.leadsets.ai/docs | Unlimited B2B Contact Data for AI Agents, Starting from $29/mo. Search people and companies, enrich contacts and verify work emails (verified, catch-all, unknown or invalid) over REST or MCP | 1,000 enrichments and 100 search records FREE, from $29 in month |
 | ZeroBounce | https://www.zerobounce.net/docs/ | Email validation API with status, sub-status, disposable, role and catch-all flags, plus AI scoring, activity data and email finder | 100 validations/month FREE with business email sign-up, pay as you go from $39 for 2,000 |
+| Veille | https://docs.veille.io | Email validation API: deliverability, disposable, role-based and catch-all detection, DNS health (MX, SPF, DMARC) and a 0-100 risk score. The same API also checks domains, IP reputation, EU VAT numbers (VIES) and IBANs | 1,000 credits FREE trial, paid from €49 / month |
 
 
 
