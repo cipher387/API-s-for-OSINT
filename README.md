@@ -195,6 +195,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Name           | Link                     | Description                                                                                                                     | Price |
 | -------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------- | ----- |
 | Frostbyte Scraper | https://agent-gateway-kappa.vercel.app | Web scraping and content extraction API — returns page HTML, text, metadata, and structured data from any URL                | 200 credits FREE |
+| Clearstream Data APIs | https://apify.com/clearstream | 15 pure-HTTP web data & OSINT APIs (LinkedIn Jobs/Company/Ad Library, Google Ads/News/Trends, Website Contacts & 90+ Tech Stack, SEC EDGAR Form 4, Shopify) — MCP & n8n ready | $5/mo FREE credit ($0.09–$4.90/1k) |
 | WebScraping.AI | https://webscraping.ai/  | Web Scraping API with built-in proxies and JS rendering                                                                         | FREE  |
 | ZenRows        | https://www.zenrows.com/ | Web Scraping API that bypasses anti-bot solutions while offering JS rendering, and rotating proxies    apiKey    Yes    Unknown | FREE  |
 | Arch Tools    | https://archtools.dev    | 61 AI tools API including web scraping, text extraction, code analysis, NLP, crypto data. REST + MCP protocol. x402 USDC micropayments | FREE tier (100 credits/mo) |
