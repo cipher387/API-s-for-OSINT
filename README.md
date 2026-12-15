@@ -179,6 +179,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | VPNDetection | https://vpndetection.io/api | VPN, Tor and relay detection for any IP address, with its country and ASN. Paid plans add proxy and hosting flags and the evidence behind each | FREE (no key, no cap) / Paid |
 | BrandShield | https://brand-checker.appwrite.network | Query 78-TLD RDAP registration status, aftermarket parking nameservers, and preliminary USPTO trademark conflicts via JSON API | FREE (no key) |
 | BrowserSolver Website Technology API | https://docs.browsersolver.com/website-technology | Lists the CMS, frameworks, analytics, CDN and security tooling exposed by a public URL, as a plain list or with confidence scores and versions | 500 credits FREE at sign-up, no card required, paid from $49 / month (1 credit per lookup) |
+| Trustgate | https://trustgate.live/docs | Fraud scoring API for IPs (proxy, VPN, Tor and datacenter detection), emails, phone numbers (carrier, line type, VoIP) and domains. Every check returns a 0-100 score with the signals behind it | 100 credits/month FREE + 1,000 IP checks/day, then from $19 |
 
 
 
