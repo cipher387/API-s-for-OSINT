@@ -430,6 +430,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | YouTube Data API               | https://developers.google.com/youtube/v3               |                                                                                                   |       |
  | Arcmira | https://arcmira.com/docs | YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. | Free tier and paid plans |
  | Reddit                         | https://www.reddit.com/dev/api/                        |                                                                                                   |       |
+ | OneFeedAPI | https://onefeedapi.com/docs/ | Search public posts and retrieve comments and trend rankings from Xiaohongshu, Douyin and WeChat | Pay per query with trial credits |
  | Vkontakte                      | https://vk.com/dev/methods                             |                                                                                                   |       |
  | Twitter API                    | https://docs.x.com/                       |                                                                                                   |       |
  | Linkedin API                   | https://docs.microsoft.com/en-us/linkedin/             |                                                                                                   |       |
