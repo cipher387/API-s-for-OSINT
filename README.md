@@ -294,6 +294,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | FairValid | https://fairvalid.com/en/help/api | Email verification API for single addresses or batch jobs; valid/invalid results cost one credit and unknown/catch-all have zero net credit cost; account and API key required | 300 shared free credits/month; paid credits available |
 | Veille | https://docs.veille.io | Email validation API: deliverability, disposable, role-based and catch-all detection, DNS health (MX, SPF, DMARC) and a 0-100 risk score. The same API also checks domains, IP reputation, EU VAT numbers (VIES) and IBANs | 1,000 credits FREE trial, paid from €49 / month |
 | Suprsonic | https://suprsonic.ai/apis/email-verify | Email verification API (SMTP mailbox, catch-all, disposable and role-account checks) plus a work email finder from a name and company domain, as REST and an MCP server | 25 credits FREE, then from $9 for 500 credits |
+| Autotouch AI | https://www.autotouch.ai/docs/api | B2B contact and company enrichment REST API (verified work emails, mobile numbers, account research, Research Tables, leads, and webhooks) plus a hosted Streamable HTTP MCP server with OAuth; account and API key required | Paid platform; 50 free credits on signup (live homepage demo without signup) |
 
 
 
