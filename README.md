@@ -144,6 +144,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | Mattermark                  | https://rapidapi.com/raygorodskij/api/Mattermark/                                                                                                                    | Get companies and investor information                                | free 14-day trial, from $49 per month |
  | W System EU Business Data | https://wsystem.dev/eu-company-registry-api | EU company lookup in official national registers (FR SIRENE, NO, FI, CZ, PL KRS, EE) with GLEIF LEI fallback, plus EU VAT (VIES), EORI and sanctions screening (EU, UN, OFAC SDN, UK). REST and remote MCP server | 20 requests/day FREE without key, then $0.01 per lookup (x402) or from EUR 19/month |
  | Kausate | https://docs.kausate.com | Real-time company data from official registers worldwide (search, reports, shareholders/UBO, financials, original filings with timestamp and hash, webhooks) | Paid, self-serve signup; sandbox available |
+ | Company Registry API | https://companyregistryapi.com/api | Search company registers by name or ID. JSON company profiles and current officers where the register publishes them. 90+ listed jurisdictions; availability and fields vary by register | FREE, no key, 60 requests/minute, attribution required |
  | Datacircle                  | https://api.datacircle.dev/v1                                                                                                                                        | Find the best GTM APIs at https://datacircle.dev. Search every API and plan, with scores from real calls | FREE, no key                          |
  | Company Social Profile Finder | https://apify.com/publicrecords/company-social-profile-finder | Company domain, name or Google Maps place ID to its LinkedIn, X, YouTube, Instagram and Facebook links, each with a confidence score and evidence. Companies only, no people lookups. REST API and remote MCP server | Paid, pricing on the Apify page |
  | Google Ads Transparency Scraper | https://apify.com/publicrecords/google-ads-transparency-scraper | Google ads a company runs, from the public Ads Transparency Center: new, running or stopped ads with first/last shown dates, by domain or advertiser ID. REST API and remote MCP server | Paid, pricing on the Apify page |
@@ -153,6 +154,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | Shopify Stores API | https://apiwren.com/shopify-stores-api | Look up a Shopify store by domain, or search about 3.5 million Shopify stores by country, industry, niche, installed app or theme. Store emails, phone numbers and social links on the Ultra and Mega plans. REST API on RapidAPI | 20 requests/month FREE (RapidAPI asks for a card), then from $14.99/month |
  | GlobalVisions Agent Data | https://globalvisions.it/agent-data/ | EU TED public procurement tenders, US SEC EDGAR (8-K, Form 4, 10-K/Q, SC 13D) & Federal Register filings, FDA recalls, NIH trials, ECB FX, DeFiLlama/Polymarket & Google OSV CVEs as normalized JSON over REST (OpenAPI 3.1), Python SDK, MCP server & hosted Apify Actors | Free 3-record live preview (no key); paid packs from €0.99 / 15 calls or $0.01-$0.05/event on Apify |
  | Piloterr | https://docs.piloterr.com | Company data as JSON from public sources: Crunchbase (companies, funding rounds, people), LinkedIn company pages and jobs, PitchBook, Glassdoor, Owler, North Data and more, plus domain WHOIS, website technology and email finder endpoints. REST API and MCP server | 500 credits FREE, no card required, paid from $49 / month |
+ | LinkedIn Company API | https://alphaosint.com/sources/linkedin-company-api/ | Unofficial API: public LinkedIn company pages by URL or company name, with industry, size, headquarters, followers, specialties and locations, as JSON | Paid |
 
 
 
@@ -180,7 +182,10 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | BrandShield | https://brand-checker.appwrite.network | Query 78-TLD RDAP registration status, aftermarket parking nameservers, and preliminary USPTO trademark conflicts via JSON API | FREE (no key) |
 | BrowserSolver Website Technology API | https://docs.browsersolver.com/website-technology | Lists the CMS, frameworks, analytics, CDN and security tooling exposed by a public URL, as a plain list or with confidence scores and versions | 500 credits FREE at sign-up, no card required, paid from $49 / month (1 credit per lookup) |
 | Proofile Quick-Check API | https://proofile.ai/scam-checker | Free no-key JSON API (`/api/quick-check?q=<domain|@handle>`) returning live RDAP registration age, registrar, Wayback Machine archive longevity, shell-domain risk signals, and quick public handle probes | FREE |
+| Vaneform | https://vaneform.com/docs/api | Website traffic estimates, traffic sources, top countries, search visibility, and RDAP/WHOIS domain intelligence via OpenAPI 3.1 REST and Bulk Traffic API (up to 100 domains/request) | 100 credits/month FREE (no card), Pro $12/mo, Bulk API packs from $10/8k |
 
+
+  
 ## Mobile Apps Endpoints
 
 
@@ -204,6 +209,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Firecrawl | https://www.firecrawl.dev/?utm_source=api-s-for-osint&utm_medium=integration | Web search, scraping and crawling API that returns pages as Markdown or structured JSON, with JavaScript rendering, PDF parsing and a hosted MCP server | FREE tier (1,000 credits/mo), paid plans from $19/mo |
 | SpecStream | https://api.specstream.ai | Web search and page extraction API with support for Tavily, Exa, Brave, Serper and SearXNG endpoints, with a remote MCP server | FREE tier (various options) |
 | CaptureKit | https://docs.capturekit.dev | Screenshot API: full-page or viewport captures of a URL as PNG, JPEG, WebP or PDF, with cookie banner blocking. The same key returns a page's content as Markdown with its metadata and links, or an AI summary of the page. Also has an MCP server | FREE tier (100 credits/mo, no card), paid from $7/mo |
+| ScrapingRabbit | https://scrapingrabbit.com/docs | Web scraping API with 144 JSON endpoints: Google Search, Maps and News, Amazon, Walmart, public YouTube, TikTok, Instagram and X profiles, tweets, YouTube comments and video transcripts. REST API, Python and Node SDKs, and an MCP server | 1,000 FREE credits on sign-up, failed calls not charged |
 
 
 
@@ -287,6 +293,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | FairValid | https://fairvalid.com/en/help/api | Email verification API for single addresses or batch jobs; valid/invalid results cost one credit and unknown/catch-all have zero net credit cost; account and API key required | 300 shared free credits/month; paid credits available |
 | Veille | https://docs.veille.io | Email validation API: deliverability, disposable, role-based and catch-all detection, DNS health (MX, SPF, DMARC) and a 0-100 risk score. The same API also checks domains, IP reputation, EU VAT numbers (VIES) and IBANs | 1,000 credits FREE trial, paid from €49 / month |
 | Suprsonic | https://suprsonic.ai/apis/email-verify | Email verification API (SMTP mailbox, catch-all, disposable and role-account checks) plus a work email finder from a name and company domain, as REST and an MCP server | 25 credits FREE, then from $9 for 500 credits |
+| Autotouch AI | https://www.autotouch.ai/docs/api | B2B contact and company enrichment REST API (verified work emails, mobile numbers, account research, Research Tables, leads, and webhooks) plus a hosted Streamable HTTP MCP server with OAuth; account and API key required | Paid platform; 50 free credits on signup (live homepage demo without signup) |
 
 
 
@@ -427,6 +434,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | YouTube Data API               | https://developers.google.com/youtube/v3               |                                                                                                   |       |
  | Arcmira | https://arcmira.com/docs | YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. | Free tier and paid plans |
  | Reddit                         | https://www.reddit.com/dev/api/                        |                                                                                                   |       |
+ | OneFeedAPI | https://onefeedapi.com/docs/ | Search public posts and retrieve comments and trend rankings from Xiaohongshu, Douyin and WeChat | Pay per query with trial credits |
  | Vkontakte                      | https://vk.com/dev/methods                             |                                                                                                   |       |
  | Twitter API                    | https://docs.x.com/                       |                                                                                                   |       |
  | Linkedin API                   | https://docs.microsoft.com/en-us/linkedin/             |                                                                                                   |       |
@@ -463,6 +471,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Tapline | https://tapline.sh/docs | Public profiles, posts, comments, transcripts and search from Instagram, TikTok, YouTube, X, LinkedIn, Facebook, Pinterest and Google Maps, plus Brave web search, as JSON over REST and an MCP server | 100 free credits, paid from $49 / month |
 | XTikAPI | https://xtikapi.com/docs | Unified REST API and hosted Streamable HTTP MCP server across 19 social media platforms (229 normalized endpoints): Douyin, Xiaohongshu (RedNote), WeChat Official Accounts and Channels, Kuaishou, Bilibili, Weibo, Zhihu, Xingtu, Pugongying, TikTok, YouTube, Instagram, X, Reddit, Threads, Telegram and LinkedIn. Failed calls are never charged | Free starter credits, pay per call ($0.002-$0.04) |
 | HuntAPI | https://docs.huntapi.com | Metadata of public video URLs from YouTube and other video platforms (title, duration, thumbnail, channel, view and like counts) as JSON, plus video download (mp4, webm, mkv) and audio extraction (mp3) | 10 free credits, no card required, paid from $99 / month |
+| SeedTopic | https://seedtopic.com/api-docs | OpenAPI 3.1 REST API for subreddit rule pre-checks (GET /boards, POST /order-previews with X-SeedTopic-Risk: 1), live brand Reddit diagnostics, scheduled posting, OP replies, and 48h-30d logged-out visibility verification with 24/48/72h exposure snapshots for post orders | Free diagnosis & rule pre-check, from $18 pay-as-you-go |
 
   
 ## UNOFFICIAL APIs
