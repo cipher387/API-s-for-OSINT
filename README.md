@@ -294,6 +294,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Veille | https://docs.veille.io | Email validation API: deliverability, disposable, role-based and catch-all detection, DNS health (MX, SPF, DMARC) and a 0-100 risk score. The same API also checks domains, IP reputation, EU VAT numbers (VIES) and IBANs | 1,000 credits FREE trial, paid from €49 / month |
 | Suprsonic | https://suprsonic.ai/apis/email-verify | Email verification API (SMTP mailbox, catch-all, disposable and role-account checks) plus a work email finder from a name and company domain, as REST and an MCP server | 25 credits FREE, then from $9 for 500 credits |
 | Autotouch AI | https://www.autotouch.ai/docs/api | B2B contact and company enrichment REST API (verified work emails, mobile numbers, account research, Research Tables, leads, and webhooks) plus a hosted Streamable HTTP MCP server with OAuth; account and API key required | Paid platform; 50 free credits on signup (live homepage demo without signup) |
+| MailGuard | https://rapidapi.com/Swaraj--Gx_iIxN-/api/mailguard-email-domain-hygiene | Email deliverability & domain hygiene REST API: syntax, typo detection, disposable and role-account flags, live MX/SPF/DMARC lookup, mail provider fingerprinting, and 0-100 score | 100 requests/month FREE, Pro from $9.99/month |
 
 
 
