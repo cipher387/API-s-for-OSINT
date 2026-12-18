@@ -183,6 +183,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | BrowserSolver Website Technology API | https://docs.browsersolver.com/website-technology | Lists the CMS, frameworks, analytics, CDN and security tooling exposed by a public URL, as a plain list or with confidence scores and versions | 500 credits FREE at sign-up, no card required, paid from $49 / month (1 credit per lookup) |
 | Proofile Quick-Check API | https://proofile.ai/scam-checker | Free no-key JSON API (`/api/quick-check?q=<domain|@handle>`) returning live RDAP registration age, registrar, Wayback Machine archive longevity, shell-domain risk signals, and quick public handle probes | FREE |
 | Vaneform | https://vaneform.com/docs/api | Website traffic estimates, traffic sources, top countries, search visibility, and RDAP/WHOIS domain intelligence via OpenAPI 3.1 REST and Bulk Traffic API (up to 100 domains/request) | 100 credits/month FREE (no card), Pro $12/mo, Bulk API packs from $10/8k |
+| Real Data Tech Stack | https://realdatahq.com/docs/tech-stack-api | Technologies a website runs, with evidence and first and last seen dates, plus email provider, MX, SPF and DMARC. Also lists every domain using a given technology. REST API and MCP server | PAID (prepaid lookup packs) |
 
 
   
