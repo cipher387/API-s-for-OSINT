@@ -536,6 +536,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
   | AssetFeed AI Detector | https://assetfeed.com/ai-content-detector/api | Estimates the AI-written share of English text, with per-segment scores | Freemium/100 credits per month free |
   | MediaStack | https://mediastack.com/ | News articles search results in JSON | 500 requests/month FREE |
   | 链小知区块链 (Lianxiaozhi) | https://lianxiaozhi.com/agent | Chinese crypto news metadata and attributed summaries; rolling seven-day news/search window | FREE, no API key |
+  | Google News API | https://alphaosint.com/sources/google-news-api/ | Unofficial API: Google News articles by keyword, location and language, with title, link, source, snippet and publication date, as JSON. REST API and hosted MCP server | Paid |
 
 
 
