@@ -546,7 +546,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | ------------- | ---------------------------- | --------------------------------- | ----- |
  | Darksearch.io | https://darksearch.io/apidoc | search by websites in .onion zone | FREE  |
  | Onion Lookup | https://onion.ail-project.org/ | onion-lookup is a service for checking the existence of Tor hidden services and retrieving their associated metadata. onion-lookup relies on an private AIL instance to obtain the metadata | FREE  |
-
+ | Threat Landscape | https://threatlandscape.io/documentation/rest | Ransomware and data-leak claims from darknet leak sites, plus threat reports with linked actors, malware, CVEs and IOCs, as STIX 2.1 over REST and TAXII 2.1 | Paid, $1,990/year, 14-day free trial on request |
 
 
 ## Torrents/file sharing
