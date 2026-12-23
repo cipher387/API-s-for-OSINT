@@ -357,6 +357,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Bitcointabyse      | https://www.bitcoinabuse.com/api-docs     | Lookup bitcoin addresses that have been linked to criminal activity                   | FREE                      |
 | Bitcoinwhoswho     | https://www.bitcoinwhoswho.com/api        | Scam reports on the Bitcoin Address                                                   | FREE                      |
 | Etherscan          | https://etherscan.io/apis                 | Ethereum explorer API                                                                 | FREE                      |
+| CryptoKeyhole      | https://cryptokeyhole.com/data-access/    | Blocks and transactions on Bitcoin, Ethereum, Litecoin, Dogecoin and Bitcoin Cash, read from its own full nodes; on-chain holdings of sanctioned organizations; major crypto hacks with their sources. OpenAPI spec and a remote MCP server | FREE, no API key; paid plans for more data |
 | apilayer coinlayer | https://coinlayer.com                     | Real-time Crypto Currency Exchange Rates                                              | FREE                      |
 | BlockFacts         | https://blockfacts.io/                    | Real-time crypto data from multiple exchanges via a single unified API, and much more | FREE                      |
 | Brave NewCoin      | https://bravenewcoin.com/developers       | Real-time and historic crypto data from more than 200+ exchanges                      | FREE                      |
