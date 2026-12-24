@@ -344,6 +344,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
   | Arquivo.pt API | https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API |   Allows full-text search and access preserved web content and related metadata. It is also possible to search by URL, accessing all versions of preserved web content. API returns a JSON object.              | FREE  |
   | Library Of Congress archive API | https://www.loc.gov/apis/ | Provides structured data about Library of Congress collections          | FREE  |
   | BotsArchive         | https://botsarchive.com/docs.html        | JSON formatted details about Telegram Bots available in database | FREE  |
+  | Web Resource Ledger API | https://docs.webresourceledger.com/api-reference/ | Capture a public web page as a signed, timestamped WACZ file with a screenshot, the HTML and the HTTP headers, verify it, and compare it with a later capture | 200 captures/month FREE, then 0.05 EUR each |
 
 ## Hashes decrypt/encrypt
 
