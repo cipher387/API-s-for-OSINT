@@ -157,6 +157,8 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | Marchés du Maroc | https://marchesdumaroc.com/mcp | Moroccan public procurement from the official tender portal: open and past tenders, purchase orders, public buyers, winning companies, competitor comparison and price benchmarks, each linked to its official notice. Remote MCP server (Streamable HTTP) | FREE, read only. OAuth or a free personal key |
  | Webin Studio Corporate KYB & OFAC Sanctions API | https://webinstudio-kyb-sanctions-api.thenthenthen.workers.dev/ | GLEIF Global LEI (ISO 17442) corporate verification and Level 2 ownership trees, daily-synced US Treasury OFAC SDN & Consolidated sanctions screening (20,028 entries, 21,342 aliases, 1,063 sanctioned crypto wallets), live DNS (A/MX/SPF/DMARC) checks, and SHA-256 audit receipts. REST API, zero-dependency Python CLI, and remote MCP server | Free keyless live previews (/v1/preview/kyb/*), then from $19/month or $0.01-$0.025/call (x402) |
  | LinkedIn Company API | https://alphaosint.com/sources/linkedin-company-api/ | Unofficial API: public LinkedIn company pages by URL or company name, with industry, size, headquarters, followers, specialties and locations, as JSON | Paid |
+ | VAT Number API | https://vatnumberapi.com/?ref=gh-osint | Validate EU VAT numbers live against VIES (27 member states and Northern Ireland) and return the registered company name and address, with input normalization and retries when VIES is congested. Offline format checks for UK, CH, NO and AU numbers. REST API with OpenAPI spec | 20 checks/day FREE without key, paid from EUR 9/month |
+ | Tianyancha Company Scraper | https://apify.com/getascraper/tianyancha-company-scraper | Chinese company by name, credit code or Tianyancha link to one record: legal representative, registered capital, status, shareholders, investments and executives. Optional ownership chain up to 3 levels, with owners at 25% or more marked as derived. No Tianyancha account needed | Paid, pay per result: $0.0145 per company profile, $0.0015 for name match only. Apify free plan includes monthly credit |
 
 
 
@@ -178,12 +180,13 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | NetAPI | https://netapi.com/help/api/ | Domain lists and datasets per TLD (DNS, IP, hostname, emails, WHOIS dates), daily newly registered and deleted domains, domain and reverse IP lookup, free compromised domains / IPs feeds and a free Top 1M websites list | FREE (feeds, Top 1M, JSON stats) / Paid plans for downloads and lookups |
 | Profundis | https://docs.profundis.io/api/api-usage/ | Search indexed DNS records and discover subdomains through an API. | PAID (subscription or credit pack) |
 | APIFreaks | https://apifreaks.com/ | One API key for 100+ APIs: WHOIS (live, historical, reverse), DNS, IP geolocation and reputation, SSL, email and phone validation, screenshots and web scraping. Also has an MCP server for AI agents | 10,000 credits FREE on signup / Paid |
-| VPNDetection | https://vpndetection.io/api | VPN, Tor and relay detection for any IP address, with its country and ASN. Paid plans add proxy and hosting flags and the evidence behind each | FREE (no key, no cap) / Paid |
+| VPNDetection | https://vpndetection.io/api?utm_source=api-s-for-osint&utm_medium=referral&utm_campaign=listing | VPN, Tor and relay detection for any IP address, with its country and ASN. Paid plans add proxy and hosting flags and the evidence behind each | FREE / Paid |
 | BrandShield | https://brand-checker.appwrite.network | Query 78-TLD RDAP registration status, aftermarket parking nameservers, and preliminary USPTO trademark conflicts via JSON API | FREE (no key) |
 | BrowserSolver Website Technology API | https://docs.browsersolver.com/website-technology | Lists the CMS, frameworks, analytics, CDN and security tooling exposed by a public URL, as a plain list or with confidence scores and versions | 500 credits FREE at sign-up, no card required, paid from $49 / month (1 credit per lookup) |
 | Proofile Quick-Check API | https://proofile.ai/scam-checker | Free no-key JSON API (`/api/quick-check?q=<domain|@handle>`) returning live RDAP registration age, registrar, Wayback Machine archive longevity, shell-domain risk signals, and quick public handle probes | FREE |
 | Vaneform | https://vaneform.com/docs/api | Website traffic estimates, traffic sources, top countries, search visibility, and RDAP/WHOIS domain intelligence via OpenAPI 3.1 REST and Bulk Traffic API (up to 100 domains/request) | 100 credits/month FREE (no card), Pro $12/mo, Bulk API packs from $10/8k |
 | Real Data Tech Stack | https://realdatahq.com/docs/tech-stack-api | Technologies a website runs, with evidence and first and last seen dates, plus email provider, MX, SPF and DMARC. Also lists every domain using a given technology. REST API and MCP server | PAID (prepaid lookup packs) |
+| OTI Labs Domain Intelligence | https://oti-labs.com/domain-intelligence-api | WHOIS/RDAP, DNS records, live SSL certificate, subdomains and SPF/DMARC/DKIM for a domain, in one call or separately. Also has an MCP server | 1,000 calls/month FREE / Paid (prepaid credits) |
 
 
   
@@ -287,7 +290,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Kiprio Email Validate | https://kiprio.com/v1/email-validate/ | Validate email addresses with MX record checks, disposable domain detection, and typo suggestions                                                                                | FREE                                               |
 | OSINT Industries      | https://www.osint.industries/         | A powerful OSINT (Open-Source Intelligence) platform designed for investigators, analysts, and organizations to uncover digital footprints and gather real-time intelligence. It enables users to search emails, phone numbers, and other selectors to reveal online presence, perform background checks, and conduct digital investigations with unmatched accuracy and immediate insights                                                                                                                                                           | Free for non-profits; pricing for others varies                                               |
 | MailVeri | https://mailveri.com/docs | Email verification REST API: SMTP mailbox check plus catch-all, disposable and role-account detection for single emails and bulk lists | 1,000 credits FREE on signup, then from $9 per 10,000 |
-| OSINT.SX | https://osint.sx/api | Checks an email, phone number, username or full name against 500+ sources and returns the sites it is registered on, with names, usernames and photos where shown | From $0.29 per search |
+| OSINT.SX | https://osint.sx/api | Checks an email, phone number, username or full name against 500+ sources and returns the sites it is registered on, with names, usernames and photos where shown | PAID. Plans from $10 a month |
 | looot | https://looot.ai | Pay-per-call API and MCP server for work email and phone lookup, email verification, and company and people enrichment | PAID. Prepaid balance from $5, failed calls cost $0, no free tier |
 | Leadsets | https://www.leadsets.ai/docs | Unlimited B2B Contact Data for AI Agents, Starting from $29/mo. Search people and companies, enrich contacts and verify work emails (verified, catch-all, unknown or invalid) over REST or MCP | 1,000 enrichments and 100 search records FREE, from $29 in month |
 | ZeroBounce | https://www.zerobounce.net/docs/ | Email validation API with status, sub-status, disposable, role and catch-all flags, plus AI scoring, activity data and email finder | 100 validations/month FREE with business email sign-up, pay as you go from $39 for 2,000 |
@@ -357,6 +360,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Bitcointabyse      | https://www.bitcoinabuse.com/api-docs     | Lookup bitcoin addresses that have been linked to criminal activity                   | FREE                      |
 | Bitcoinwhoswho     | https://www.bitcoinwhoswho.com/api        | Scam reports on the Bitcoin Address                                                   | FREE                      |
 | Etherscan          | https://etherscan.io/apis                 | Ethereum explorer API                                                                 | FREE                      |
+| CryptoKeyhole      | https://cryptokeyhole.com/data-access/    | Blocks and transactions on Bitcoin, Ethereum, Litecoin, Dogecoin and Bitcoin Cash, read from its own full nodes; on-chain holdings of sanctioned organizations; major crypto hacks with their sources. OpenAPI spec and a remote MCP server | FREE, no API key; paid plans for more data |
 | apilayer coinlayer | https://coinlayer.com                     | Real-time Crypto Currency Exchange Rates                                              | FREE                      |
 | BlockFacts         | https://blockfacts.io/                    | Real-time crypto data from multiple exchanges via a single unified API, and much more | FREE                      |
 | Brave NewCoin      | https://bravenewcoin.com/developers       | Real-time and historic crypto data from more than 200+ exchanges                      | FREE                      |
@@ -364,6 +368,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | WalletLabels     | https://walletlabels.xyz/#api | Labels for 7,5 million Ethereum wallets                                                             | FREE                      |
 | XMRList            | https://xmrlist.com/api                   | Open data on businesses that accept Monero: category, country, KYC policy, Tor address | FREE                      |
 | Iris | https://iriscan.app/docs/api | Follow funds from a wallet or transaction through swaps, bridges and mixers to the wallet or service holding them today (Bitcoin, Ethereum and EVM chains, Solana, Tron); also an MCP server | Paid, from the $299/month Pro plan |
+| Nano.to RPC | https://docs.nano.to/rpc | Public Nano (XNO) node RPC: account balance and history, receivable blocks, block info | FREE (rate-limited), paid plans |
 
 
 
@@ -477,6 +482,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | SocialTap | https://socialtap.dev/docs/?ref=oss-api-s-for-osint | Public profiles, posts, comments, transcripts, search and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Reddit, Facebook and more, as JSON in one schema, over REST or a hosted MCP server | Free credits on sign-up, then pay as you go |
 | SeedTopic | https://seedtopic.com/api-docs | OpenAPI 3.1 REST API for subreddit rule pre-checks (GET /boards, POST /order-previews with X-SeedTopic-Risk: 1), live brand Reddit diagnostics, scheduled posting, OP replies, and 48h-30d logged-out visibility verification with 24/48/72h exposure snapshots for post orders | Free diagnosis & rule pre-check, from $18 pay-as-you-go |
 | okdata | https://okdata.online/docs/?src=gh-list-osint | Public posts, comments, profiles, search results and trending lists from 77 platforms (583 endpoints), including TikTok, YouTube, X, Instagram, Reddit, RedNote (Xiaohongshu), Douyin, WeChat, Weibo and Bilibili, as JSON over REST, Python and TypeScript SDKs or a remote MCP server | Pay per call from $0.00033; a new key comes with $0.20 of trial credit |
+| TranscriptFetch | https://transcriptfetch.com/docs | Transcripts of YouTube, TikTok and Instagram videos with timestamps (AI transcription when there are no captions), plus YouTube search, channels and playlists, as JSON over REST and a hosted MCP server | 50 free credits, paid from $5 / month |
 
   
 ## UNOFFICIAL APIs
@@ -537,6 +543,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
   | MediaStack | https://mediastack.com/ | News articles search results in JSON | 500 requests/month FREE |
   | 链小知区块链 (Lianxiaozhi) | https://lianxiaozhi.com/agent | Chinese crypto news metadata and attributed summaries; rolling seven-day news/search window | FREE, no API key |
   | Google News API | https://alphaosint.com/sources/google-news-api/ | Unofficial API: Google News articles by keyword, location and language, with title, link, source, snippet and publication date, as JSON. REST API and hosted MCP server | Paid |
+  | FinHot | https://finhot.wangdada8208.xyz/en/agent | China and global financial news intelligence with AI-translated bilingual EN/ZH summaries, source-linked daily briefings, REST API v1 (OpenAPI), remote MCP server, and RSS feeds | FREE, no API key |
 
 
 
@@ -547,7 +554,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | ------------- | ---------------------------- | --------------------------------- | ----- |
  | Darksearch.io | https://darksearch.io/apidoc | search by websites in .onion zone | FREE  |
  | Onion Lookup | https://onion.ail-project.org/ | onion-lookup is a service for checking the existence of Tor hidden services and retrieving their associated metadata. onion-lookup relies on an private AIL instance to obtain the metadata | FREE  |
-
+ | Threat Landscape | https://threatlandscape.io/documentation/rest | Ransomware and data-leak claims from darknet leak sites, plus threat reports with linked actors, malware, CVEs and IOCs, as STIX 2.1 over REST and TAXII 2.1 | Paid, $1,990/year, 14-day free trial on request |
 
 
 ## Torrents/file sharing
