@@ -369,6 +369,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | XMRList            | https://xmrlist.com/api                   | Open data on businesses that accept Monero: category, country, KYC policy, Tor address | FREE                      |
 | Iris | https://iriscan.app/docs/api | Follow funds from a wallet or transaction through swaps, bridges and mixers to the wallet or service holding them today (Bitcoin, Ethereum and EVM chains, Solana, Tron); also an MCP server | Paid, from the $299/month Pro plan |
 | Nano.to RPC | https://docs.nano.to/rpc | Public Nano (XNO) node RPC: account balance and history, receivable blocks, block info | FREE (rate-limited), paid plans |
+| Bitpont | https://www.bitpont.com/developers/markets/ | Check GMX market contracts, token addresses and timestamped long and short open interest on Arbitrum | Free public reads without a key, subject to shared limits |
 
 
 
