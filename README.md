@@ -105,6 +105,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Plivo      | https://www.plivo.com/lookup/           | Determine carrier, number type, format, and country for any phone number worldwide | from $0.04 per request                        |
 | GetContact | https://github.com/kovinevmv/getcontact | Find info about user by phone number                                               | from $6,89 in months/100 requests             |
 | Veriphone  | https://veriphone.io/                   | Phone number validation & carrier lookup                                           | 1000 requests/month FREE                                          |
+| PayloadAPI Reverse Phone Lookup | https://payloadapi.com/apis/reverse-phone-lookup-api | Registered name (CNAM), carrier and line type for a phone number. Checks regional databases for India and Israel, then global CNAM networks. REST API and MCP endpoint | 50 requests/month FREE |
 
 
 ## Address/ZIP codes lookup
