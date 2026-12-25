@@ -120,6 +120,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Openweathermap geocoding API | https://openweathermap.org/api/geocoding-api                        | get geographical coordinates (lat, lon) by using name of the location (city name or area name)      | 60 calls/minute 1,000,000 calls/month |
 | DistanceMatrix               | https://distancematrix.ai/product                                   | Calculate, evaluate and plan your routes                                                            | $1.25-$2 per 1000 elements            |
 | Geotagging API   | https://geotagging.ai/    | Predict geolocations by texts                                                                                                                                                                                                  | Freemium                      | 
+| Trueway Geocoding API | https://api.market/store/trueway/geocoding | Forward and reverse geocoding worldwide, JSON with address parts and a precision flag (exact, approximate, centroid) | 7-day trial with 5000 requests FREE, then from $49 per month |
 
 
 
