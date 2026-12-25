@@ -92,6 +92,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | Noimosiny    | https://noimosiny.com/  | Email, phone and username lookup. 250+ modules  | PAID |
  | Social Links    | https://sociallinks.io/products/sl-api   |  Email info lookup, phone info lookup, individual and company profiling, social media tracking, dark web monitoring and more. Code example of using this API for face search in this [repo](https://github.com/SocialLinks-IO/sociallinks-api) | PAID. Price per request |
  | Opsis | https://useopsis.com/docs/api | Email and username lookup API. Searches 1,000+ modules and returns structured JSON with the profile details each source exposes, with streaming progress | PAID. API access on the Pro plan, prepaid credits from $20 for 50 |
+ | WhiteBridge AI | https://docs.whitebridge.ai/ | REST API for passive people research across 100+ public sources: social candidate search (LinkedIn, Facebook, Instagram, X, TikTok), structured JSON reports (career, social media, photos, adverse media, data breaches, online presence), raw source URLs, webhooks and PDF export | PAID (per-report credits; 3 free trial credits for verified business/investigator emails) |
 
 
 
