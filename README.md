@@ -309,6 +309,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Genderize.io           | https://genderize.io        | Instantly answers the question of how likely a certain name is to be male or female and shows the popularity of the name.                                                                                                                                         | 1000 names/day free                                              |
 | Agify.io           | https://agify.io       | Predicts the age of a person given their name                                                                                                                                       | 1000 names/day free                                              |
 | Nataonalize.io           | https://nationalize.io      | Predicts the nationality of a person given their name                                                                                                                                      | 1000 names/day free                                              |
+| Pane Nováku | https://panenovaku.cz/en/docs | Generate all seven Czech grammatical cases of a name, including the vocative, to match inflected names in Czech text. | 50 names per day free on the web. REST API requires a key and paid credits (99 CZK for 1,000 names). |
 
 
 
