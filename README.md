@@ -226,6 +226,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | WhoisXMLApi  | https://whois.whoisxmlapi.com           | gathers a variety of domain ownership and registration data points from a comprehensive WHOIS database                        | 500 requests in month/FREE |
 | IPtoWhois    | https://www.ip2whois.com/developers-api | Get detailed info about a domain                                                                                              | 500 requests/month FREE                       |
 | WhoisJsonApi | https://whoisjsonapi.com/               | Provides WHOIS data for all domain names, registrars, countries, and TLDs, covering the entire internet.                      | 2 millions/requests for $50|
+| BulkSearch   | https://bulksearch.domains/docs         | WHOIS record of a domain (registrar, dates, statuses, nameservers), when each source first and last saw it, and bulk availability checks. Also has an MCP server | 1,000 WHOIS requests/month FREE, availability checks FREE without a key / Paid |
  
 ## GEO IP
 
