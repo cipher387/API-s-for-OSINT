@@ -299,6 +299,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Suprsonic | https://suprsonic.ai/apis/email-verify | Email verification API (SMTP mailbox, catch-all, disposable and role-account checks) plus a work email finder from a name and company domain, as REST and an MCP server | 25 credits FREE, then from $9 for 500 credits |
 | Autotouch AI | https://www.autotouch.ai/docs/api | B2B contact and company enrichment REST API (verified work emails, mobile numbers, account research, Research Tables, leads, and webhooks) plus a hosted Streamable HTTP MCP server with OAuth; account and API key required | Paid platform; 50 free credits on signup (live homepage demo without signup) |
 | MailGuard | https://rapidapi.com/Swaraj--Gx_iIxN-/api/mailguard-email-domain-hygiene | Email deliverability & domain hygiene REST API: syntax, typo detection, disposable and role-account flags, live MX/SPF/DMARC lookup, mail provider fingerprinting, and 0-100 score | 100 requests/month FREE, Pro from $9.99/month |
+| Email Validation | https://email-validation.org/docs/ | Email verification REST API for single addresses and bulk lists: valid, invalid, catch-all, disposable or unknown, with the reason | Up to 500 credits FREE on signup (100 with a free or personal mailbox, or a relay address), then from $22 for 10,000 |
 
 
 
