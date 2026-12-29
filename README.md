@@ -483,6 +483,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | SeedTopic | https://seedtopic.com/api-docs | OpenAPI 3.1 REST API for subreddit rule pre-checks (GET /boards, POST /order-previews with X-SeedTopic-Risk: 1), live brand Reddit diagnostics, scheduled posting, OP replies, and 48h-30d logged-out visibility verification with 24/48/72h exposure snapshots for post orders | Free diagnosis & rule pre-check, from $18 pay-as-you-go |
 | okdata | https://okdata.online/docs/?src=gh-list-osint | Public posts, comments, profiles, search results and trending lists from 77 platforms (583 endpoints), including TikTok, YouTube, X, Instagram, Reddit, RedNote (Xiaohongshu), Douyin, WeChat, Weibo and Bilibili, as JSON over REST, Python and TypeScript SDKs or a remote MCP server | Pay per call from $0.00033; a new key comes with $0.20 of trial credit |
 | TranscriptFetch | https://transcriptfetch.com/docs | Transcripts of YouTube, TikTok and Instagram videos with timestamps (AI transcription when there are no captions), plus YouTube search, channels and playlists, as JSON over REST and a hosted MCP server | 50 free credits, paid from $5 / month |
+| UpvotePulse | https://upvotepulse.com/ | Read-only public Reddit data API (subreddit posts, nested comment trees, search, author snapshots, private Atom 1.0 feeds, and HMAC-SHA256 webhooks) plus a 7-tool hosted MCP server. Unaffiliated with Reddit, Inc. | Recurring free developer tier (12,500 credits / 50 req per month), PAYG packs from $10, Monitors from $19 / month |
 
   
 ## UNOFFICIAL APIs
