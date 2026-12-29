@@ -593,6 +593,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
   | AviationAPI     | https://docs.aviationapi.com/                 | FAA Aeronautical Charts and Publications, Airport Information, and Airport Weather | FREE  |
   | FachaAPI | https://api.facha.dev | Aircraft details and live positioning API | FREE  |
   | Phantom Tide Restricted-Airspace Feed | https://github.com/tg12/phantomtide?tab=readme-ov-file#public-restricted-airspace-feed | Replay-derived restricted-airspace crossing feed for aircraft observed in public airspace data | FREE  |
+  | WhatFliesWhere API | https://whatflieswhere.com/api | Airline routes and flight schedules worldwide, with flight numbers, days, times, aircraft and season dates | Free key for non-commercial projects, paid plans from $59 a month |
  
 ## Webcams
  
