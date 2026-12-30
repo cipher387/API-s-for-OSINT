@@ -214,6 +214,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | SpecStream | https://api.specstream.ai | Web search and page extraction API with support for Tavily, Exa, Brave, Serper and SearXNG endpoints, with a remote MCP server | FREE tier (various options) |
 | CaptureKit | https://docs.capturekit.dev | Screenshot API: full-page or viewport captures of a URL as PNG, JPEG, WebP or PDF, with cookie banner blocking. The same key returns a page's content as Markdown with its metadata and links, or an AI summary of the page. Also has an MCP server | FREE tier (100 credits/mo, no card), paid from $7/mo |
 | ScrapingRabbit | https://scrapingrabbit.com/docs | Web scraping API with 144 JSON endpoints: Google Search, Maps and News, Amazon, Walmart, public YouTube, TikTok, Instagram and X profiles, tweets, YouTube comments and video transcripts. REST API, Python and Node SDKs, and an MCP server | 1,000 FREE credits on sign-up, failed calls not charged |
+| Wayfern | https://wayfern.com | Web Data API that scrapes, crawls, maps and extracts pages as Markdown, JSON or screenshots, run in anti-detect Chromium. The same credits cover a search API for Google, Bing and DuckDuckGo, hosted Chromium over CDP for Playwright and Puppeteer, and a remote MCP server | Paid, from $19/mo (1,520 credits), no free tier. Failed work is not billed |
 
 
 
