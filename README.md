@@ -579,6 +579,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | KEVin API | https://kevin.gtfkd.com/ | API for accessing CISA's Known Exploited Vulnerabilities Catalog (KEV) and CVE Data | FREE |
  | Vulners.com API | https://vulners.com | Get basic information about CVE | FREE for personal use |
  | ICHI Internet Cyber Health Index | https://ichi.global/api/alerts | HI provides a free, public API returning aggregated cybersecurity threat intelligence — critical threat alerts drawn from 20+ named, source-transparent public feeds (CISA KEV, CVE/NVD, Shodan, Censys, abuse.ch, US-CERT advisories, SANS ISC, and others). | FREE |
+ | ResilientX Security Community API | https://community.resilientx.com/docs/api | Get CVE details with EPSS score, CISA KEV and EU (EUVD) exploited status. Search by keyword, vendor, CPE or package. No key needed, 30 requests per minute | FREE |
 
 
 
