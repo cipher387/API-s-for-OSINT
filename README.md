@@ -187,6 +187,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Vaneform | https://vaneform.com/docs/api | Website traffic estimates, traffic sources, top countries, search visibility, and RDAP/WHOIS domain intelligence via OpenAPI 3.1 REST and Bulk Traffic API (up to 100 domains/request) | 100 credits/month FREE (no card), Pro $12/mo, Bulk API packs from $10/8k |
 | Real Data Tech Stack | https://realdatahq.com/docs/tech-stack-api | Technologies a website runs, with evidence and first and last seen dates, plus email provider, MX, SPF and DMARC. Also lists every domain using a given technology. REST API and MCP server | PAID (prepaid lookup packs) |
 | OTI Labs Domain Intelligence | https://oti-labs.com/domain-intelligence-api | WHOIS/RDAP, DNS records, live SSL certificate, subdomains and SPF/DMARC/DKIM for a domain, in one call or separately. Also has an MCP server | 1,000 calls/month FREE / Paid (prepaid credits) |
+| Sumlator | https://sumlator.com/developers | Free no-key CORS JSON API, 20-tool remote MCP server (`https://sumlator.com/mcp`), and npm CLI (`npx -y sumlator-cli`) querying 6.6M+ crawled websites, 19.39M+ ranked domains, raw HTML/HTTP headers, tech stacks, DNS/TLS/SPF/DMARC, reverse IP/ASN pivots, and a 126.1M-domain Common Crawl backlink graph | FREE |
 
 
   
