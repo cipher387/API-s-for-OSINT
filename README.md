@@ -445,6 +445,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | OneFeedAPI | https://onefeedapi.com/docs/ | Search public posts and retrieve comments and trend rankings from Xiaohongshu, Douyin and WeChat | Pay per query with trial credits |
  | Vkontakte                      | https://vk.com/dev/methods                             |                                                                                                   |       |
  | Twitter API                    | https://docs.x.com/                       |                                                                                                   |       |
+ | Xanguard | https://docs.xanguard.tech | Real-time sub-second Twitter/X WebSocket stream, REST API, deleted-post recovery, image OCR, profile and follow monitoring, and MCP server | From $49 / month (24h trial) |
  | Linkedin API                   | https://docs.microsoft.com/en-us/linkedin/             |                                                                                                   |       |
  | All Facebook and Instagram API | https://developers.facebook.com/docs/                  |                                                                                                   |       |
  | Whatsapp Business API          | https://www.whatsapp.com/business/api                  |                                                                                                   |       |
