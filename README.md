@@ -196,6 +196,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Name              | Link                          | Description                                                                                                                                                                                                                                       | Price                            |
 | ----------------- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------- |
 | BeVigil OSINT API | https://bevigil.com/osint-api | provides access to millions of asset footprint data points including domain intel, cloud services, API information, and third party assets extracted from millions of mobile apps being continuously uploaded and scanned by users on bevigil.com | 50 credits free/1000 credits/$50 |
+| Forge Data App Store API | https://rapidapi.com/forge-data-forge-data-default/api/app-store-api-search-app-details-reviews | Search Apple App Store apps by country, get app details by App Store ID or bundle ID, and read public customer reviews | Free tier (50 requests/month), paid from $9.99/month |
  
  
 ## Scraping
