@@ -159,6 +159,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
  | LinkedIn Company API | https://alphaosint.com/sources/linkedin-company-api/ | Unofficial API: public LinkedIn company pages by URL or company name, with industry, size, headquarters, followers, specialties and locations, as JSON | Paid |
  | VAT Number API | https://vatnumberapi.com/?ref=gh-osint | Validate EU VAT numbers live against VIES (27 member states and Northern Ireland) and return the registered company name and address, with input normalization and retries when VIES is congested. Offline format checks for UK, CH, NO and AU numbers. REST API with OpenAPI spec | 20 checks/day FREE without key, paid from EUR 9/month |
  | Tianyancha Company Scraper | https://apify.com/getascraper/tianyancha-company-scraper | Chinese company by name, credit code or Tianyancha link to one record: legal representative, registered capital, status, shareholders, investments and executives. Optional ownership chain up to 3 levels, with owners at 25% or more marked as derived. No Tianyancha account needed | Paid, pay per result: $0.0145 per company profile, $0.0015 for name match only. Apify free plan includes monthly credit |
+ | IndiaCos | https://indiacos.com/api/docs | Indian companies and LLPs from public registers by name, CIN, GSTIN, PAN or DIN: status, directors and related companies, GST filings, charges, EPF, trade marks, defaulter lists and court cases. REST (OpenAPI) and remote MCP server | ₹50 free credit on signup, then ₹0.40 per call |
 
 
 
